@@ -59,12 +59,11 @@
       "versions": [
         {
           "version": "2.1.0",
-          "publishTimestamp": 1796276352,
+          "publishTimestamp": 1796276380,
           "source": {
             "type": "git",
             "url": "https://github.com/Erillo/dsh-startup-film",
-            "commit": "ac54eabc6640b44360afcb355b2c07f743dc9752",
-            "path": "."
+            "commit": "ac54eabc6640b44360afcb355b2c07f743dc9752"
           },
           "engines": {
             "dsh": ">=0.2.0-0"

@@ -56,7 +56,7 @@ const index = {
           publishTimestamp: now,
           source: useNpm
             ? { type: 'npm', registry: 'https://registry.npmjs.org' }
-            : { type: 'git', url: repositoryUrl, commit, path: '.' },
+            : { type: 'git', url: repositoryUrl, commit },
           engines: { dsh: '>=0.2.0-0' },
         },
       ],
