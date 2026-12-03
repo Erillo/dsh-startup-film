@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH startup films",
+    "zh": "DSH 开场动画"
+  },
+  "description": {
+    "en": "Startup films for the DeepSeek Harness Web UI.",
+    "zh": "DeepSeek Harness Web 界面的开场动画。"
+  },
+  "metadata": {
+    "categories": {
+      "appearance": {
+        "title": {
+          "en": "Appearance",
+          "zh": "外观"
+        }
+      }
+    },
+    "labels": {
+      "has-settings": {
+        "title": {
+          "en": "Settings card",
+          "zh": "带设置卡片"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-startup-film",
+      "title": {
+        "en": "DELTA CIRCUIT startup film",
+        "zh": "莱茵风开场动画"
+      },
+      "description": {
+        "en": "Rhine-style opening: emblem, identity card, live Skills and Plugins, then a countdown or a click into the workbench.",
+        "zh": "莱茵风开场：徽章、身份卡、真实的 Skills 与插件清单，结束后倒计时或点击进入工作台。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRFTFRBIENJUkNVSVQiPgogIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjEyIiBmaWxsPSIjMTAxNDE4Ii8+CiAgPHBhdGggZD0iTTMyIDExIEw1NSA1MSBIOSBaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMmY0ZjIiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTIxIDQyIFYyNyBIMjUgQTcuNSA3LjUgMCAwIDEgMjUgNDIgWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjJmNGYyIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0zNSAyNyBWNDIgTTM1IDM0LjUgSDQyIE00MiAyNyBWNDIiIHN0cm9rZT0iI2YyZjRmMiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xNCA1MSBIMjEgTTQzIDUxIEg1MCIgc3Ryb2tlPSIjZjI2MjJhIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSI0NyIgcj0iMS43IiBmaWxsPSIjZjI2MjJhIi8+Cjwvc3ZnPg==",
+      "author": "Erillo",
+      "homepage": "https://github.com/Erillo/dsh-startup-film",
+      "repository": {
+        "url": "https://github.com/Erillo/dsh-startup-film"
+      },
+      "metadata": {
+        "category": "appearance",
+        "keywords": [
+          "startup",
+          "animation",
+          "splash"
+        ],
+        "labels": [
+          "has-settings"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "2.1.0",
+          "publishTimestamp": 1796276339,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Erillo/dsh-startup-film",
+            "commit": "0000000000000000000000000000000000000000",
+            "path": "."
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
+        }
+      ]
+    }
+  ]
+}

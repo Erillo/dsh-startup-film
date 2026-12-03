@@ -1,0 +1,24 @@
+# Bundle patch: one host plugin, no dependencies.
+# Every option below is optional; the commented values are the defaults.
+- insert:
+    - id: startup-film
+      name: 'dsh-startup-film'
+      config:
+        enabled: true
+        # auto | light | dark — auto is paper-white 07:00–18:59, dark after.
+        theme: auto
+        # interactive: the film pauses at its own checkpoints (its design).
+        # continuous:  runs straight through to the finale.
+        autoPlay: interactive
+        # Park right after the first act until you press 继续.
+        holdAfterFirstAct: false
+        # click: wait for 进入 Harness. auto: count down, then enter.
+        enterGate: click
+        # Seconds for enterGate: auto (1–30).
+        autoEnterDelay: 6
+        # Blend the Windows caption buttons into the film while it plays.
+        captionBlend: true
+        sound: true
+        # Optional identity overrides; empty keeps the saved profile.
+        username: ''
+        badge: ''

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="DELTA CIRCUIT">
+  <rect width="64" height="64" rx="12" fill="#101418"/>
+  <path d="M32 11 L55 51 H9 Z" fill="none" stroke="#f2f4f2" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M21 42 V27 H25 A7.5 7.5 0 0 1 25 42 Z" fill="none" stroke="#f2f4f2" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M35 27 V42 M35 34.5 H42 M42 27 V42" stroke="#f2f4f2" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M14 51 H21 M43 51 H50" stroke="#f2622a" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="32" cy="47" r="1.7" fill="#f2622a"/>
+</svg>
